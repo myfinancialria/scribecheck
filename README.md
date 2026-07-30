@@ -96,6 +96,11 @@ cd viewer && npm install && npm run dev
 
 Reads `findings.json`. The CLI and the viewer never talk at runtime.
 
+`/console` replays a recorded run. Pass `--events events.jsonl` to the CLI and
+the engine timestamps every step — parse, each check, every model verdict — as
+it happens. The console plays that file back (time-compressed, factor shown in
+the corner), so what you watch is the run itself, not an animation of one.
+
 ## Honest limitations
 
 - The drug lexicon in `scribecheck/lexicon.py` is a seed list of ~35 names, not

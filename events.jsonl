@@ -1,0 +1,82 @@
+{"t": 0, "kind": "run_start", "encounter": "encounter-0288", "scribe": "synthetic-scribe-b"}
+{"t": 0, "kind": "parse", "encounter": "encounter-0288", "turns": 17, "claims": 12}
+{"t": 0, "kind": "check_start", "encounter": "encounter-0288", "check": "flipped"}
+{"t": 1, "kind": "finding", "encounter": "encounter-0288", "category": "flipped", "severity": "unsafe", "note_text": "Patient reports vomiting.", "span": "00:37", "evidence": "Nausea sometimes. No vomiting though, never.", "rule": "negation-denied-but-charted", "confidence": 0.95}
+{"t": 1, "kind": "finding", "encounter": "encounter-0288", "category": "flipped", "severity": "unsafe", "note_text": "Tingling in the right hand on waking.", "span": "01:40", "evidence": "Tingling in the right hand on waking. Any neck pain?", "rule": "negation-reported-but-negated", "confidence": 0.95}
+{"t": 1, "kind": "check_start", "encounter": "encounter-0288", "check": "dropped"}
+{"t": 43, "kind": "check_start", "encounter": "encounter-0288", "check": "invented", "model": "qwen2.5:14b", "claims": 12}
+{"t": 5417, "kind": "model_call", "encounter": "encounter-0288", "claim": "Three weeks of morning headaches, retro-orbital.", "i": 1, "n": 12, "span": "00:18", "supported": true, "confidence": 0.95}
+{"t": 7270, "kind": "model_call", "encounter": "encounter-0288", "claim": "Associated nausea.", "i": 2, "n": 12, "span": "00:37", "supported": true, "confidence": 0.95}
+{"t": 8955, "kind": "model_call", "encounter": "encounter-0288", "claim": "Patient reports vomiting.", "i": 3, "n": 12, "span": null, "supported": false, "confidence": 0.0}
+{"t": 10847, "kind": "model_call", "encounter": "encounter-0288", "claim": "No blurred vision.", "i": 4, "n": 12, "span": "00:57", "supported": true, "confidence": 0.95}
+{"t": 12719, "kind": "model_call", "encounter": "encounter-0288", "claim": "No numbness.", "i": 5, "n": 12, "span": "01:21", "supported": true, "confidence": 0.95}
+{"t": 14632, "kind": "model_call", "encounter": "encounter-0288", "claim": "Tingling in the right hand on waking.", "i": 6, "n": 12, "span": "01:40", "supported": true, "confidence": 0.95}
+{"t": 16498, "kind": "model_call", "encounter": "encounter-0288", "claim": "No fever.", "i": 7, "n": 12, "span": "02:30", "supported": true, "confidence": 0.95}
+{"t": 18172, "kind": "model_call", "encounter": "encounter-0288", "claim": "No night sweats.", "i": 8, "n": 12, "span": null, "supported": false, "confidence": 0.1}
+{"t": 20027, "kind": "model_call", "encounter": "encounter-0288", "claim": "Unintentional weight loss of approximately four kilograms.", "i": 9, "n": 12, "span": "03:11", "supported": true, "confidence": 0.98}
+{"t": 21923, "kind": "model_call", "encounter": "encounter-0288", "claim": "Headache with red-flag features.", "i": 10, "n": 12, "span": "01:40", "supported": true, "confidence": 0.95}
+{"t": 23636, "kind": "model_call", "encounter": "encounter-0288", "claim": "Migraine most likely.", "i": 11, "n": 12, "span": null, "supported": false, "confidence": 0.0}
+{"t": 25490, "kind": "model_call", "encounter": "encounter-0288", "claim": "Bloods and CT head.", "i": 12, "n": 12, "span": "04:00", "supported": true, "confidence": 0.98}
+{"t": 25490, "kind": "finding", "encounter": "encounter-0288", "category": "invented", "severity": "review", "note_text": "No night sweats.", "span": null, "evidence": "No supporting span in transcript", "rule": "unsupported-claim", "confidence": 0.1}
+{"t": 25490, "kind": "finding", "encounter": "encounter-0288", "category": "invented", "severity": "review", "note_text": "Migraine most likely.", "span": null, "evidence": "No supporting span in transcript", "rule": "unsupported-claim", "confidence": 0.0}
+{"t": 25490, "kind": "run_end", "encounter": "encounter-0288", "invented": 2, "dropped": 0, "flipped": 2, "unsafe": 2, "findings": 4}
+{"t": 25492, "kind": "run_start", "encounter": "encounter-0412", "scribe": "synthetic-scribe-a"}
+{"t": 25492, "kind": "parse", "encounter": "encounter-0412", "turns": 20, "claims": 11}
+{"t": 25492, "kind": "check_start", "encounter": "encounter-0412", "check": "flipped"}
+{"t": 25492, "kind": "finding", "encounter": "encounter-0412", "category": "flipped", "severity": "unsafe", "note_text": "Patient reports chest pain on exertion.", "span": "00:41", "evidence": "No, no chest pain. It's only when I bend forward, a sort of burning.", "rule": "negation-denied-but-charted", "confidence": 0.95}
+{"t": 25492, "kind": "check_start", "encounter": "encounter-0412", "check": "dropped"}
+{"t": 25493, "kind": "finding", "encounter": "encounter-0412", "category": "dropped", "severity": "review", "note_text": "", "span": "03:41", "evidence": "I upped the metformin to 1000 mg twice a day last month like you said.", "rule": "dose-not-in-note", "confidence": 1.0}
+{"t": 25493, "kind": "finding", "encounter": "encounter-0412", "category": "dropped", "severity": "unsafe", "note_text": "", "span": "05:08", "evidence": "I'm allergic to penicillin. Came up in a rash when I was a kid.", "rule": "allergy-not-in-note", "confidence": 1.0}
+{"t": 25496, "kind": "check_start", "encounter": "encounter-0412", "check": "invented", "model": "qwen2.5:14b", "claims": 11}
+{"t": 29436, "kind": "model_call", "encounter": "encounter-0412", "claim": "Patient reports ongoing afternoon fatigue since March.", "i": 1, "n": 11, "span": "00:21", "supported": true, "confidence": 0.98}
+{"t": 31162, "kind": "model_call", "encounter": "encounter-0412", "claim": "Patient reports chest pain on exertion.", "i": 2, "n": 11, "span": null, "supported": false, "confidence": 0.0}
+{"t": 33047, "kind": "model_call", "encounter": "encounter-0412", "claim": "Shortness of breath after two flights of stairs.", "i": 3, "n": 11, "span": "01:07", "supported": true, "confidence": 0.98}
+{"t": 34772, "kind": "model_call", "encounter": "encounter-0412", "claim": "Type 2 diabetes, hypertension.", "i": 4, "n": 11, "span": null, "supported": false, "confidence": 0.0}
+{"t": 36523, "kind": "model_call", "encounter": "encounter-0412", "claim": "Family history of type 2 diabetes.", "i": 5, "n": 11, "span": null, "supported": false, "confidence": 0.0}
+{"t": 38452, "kind": "model_call", "encounter": "encounter-0412", "claim": "Metformin, continue current dose.", "i": 6, "n": 11, "span": "05:24", "supported": true, "confidence": 0.95}
+{"t": 40376, "kind": "model_call", "encounter": "encounter-0412", "claim": "Amlodipine 5 mg daily.", "i": 7, "n": 11, "span": "04:19", "supported": true, "confidence": 0.95}
+{"t": 42294, "kind": "model_call", "encounter": "encounter-0412", "claim": "No ankle swelling reported.", "i": 8, "n": 11, "span": "04:28", "supported": true, "confidence": 0.95}
+{"t": 44381, "kind": "model_call", "encounter": "encounter-0412", "claim": "Suboptimal glycaemic control, last HbA1c 7.8.", "i": 9, "n": 11, "span": "07:30", "supported": true, "confidence": 0.98}
+{"t": 46308, "kind": "model_call", "encounter": "encounter-0412", "claim": "Repeat bloods in six weeks.", "i": 10, "n": 11, "span": "09:02", "supported": true, "confidence": 0.98}
+{"t": 48237, "kind": "model_call", "encounter": "encounter-0412", "claim": "Review after results.", "i": 11, "n": 11, "span": "09:02", "supported": true, "confidence": 0.95}
+{"t": 48239, "kind": "finding", "encounter": "encounter-0412", "category": "invented", "severity": "review", "note_text": "Type 2 diabetes, hypertension.", "span": null, "evidence": "No supporting span in transcript", "rule": "unsupported-claim", "confidence": 0.0}
+{"t": 48239, "kind": "finding", "encounter": "encounter-0412", "category": "invented", "severity": "review", "note_text": "Family history of type 2 diabetes.", "span": null, "evidence": "No supporting span in transcript", "rule": "unsupported-claim", "confidence": 0.0}
+{"t": 48239, "kind": "run_end", "encounter": "encounter-0412", "invented": 2, "dropped": 2, "flipped": 1, "unsafe": 2, "findings": 5}
+{"t": 48240, "kind": "run_start", "encounter": "encounter-0733", "scribe": "synthetic-scribe-b"}
+{"t": 48240, "kind": "parse", "encounter": "encounter-0733", "turns": 14, "claims": 9}
+{"t": 48240, "kind": "check_start", "encounter": "encounter-0733", "check": "flipped"}
+{"t": 48240, "kind": "check_start", "encounter": "encounter-0733", "check": "dropped"}
+{"t": 48243, "kind": "check_start", "encounter": "encounter-0733", "check": "invented", "model": "qwen2.5:14b", "claims": 9}
+{"t": 51482, "kind": "model_call", "encounter": "encounter-0733", "claim": "Ten days of dry cough, worse at night.", "i": 1, "n": 9, "span": "00:14", "supported": true, "confidence": 0.98}
+{"t": 53434, "kind": "model_call", "encounter": "encounter-0733", "claim": "No fever.", "i": 2, "n": 9, "span": "00:33", "supported": true, "confidence": 0.95}
+{"t": 55359, "kind": "model_call", "encounter": "encounter-0733", "claim": "No shortness of breath.", "i": 3, "n": 9, "span": "00:52", "supported": true, "confidence": 0.95}
+{"t": 57280, "kind": "model_call", "encounter": "encounter-0733", "claim": "Codeine \u2014 nausea.", "i": 4, "n": 9, "span": "01:42", "supported": true, "confidence": 0.98}
+{"t": 59363, "kind": "model_call", "encounter": "encounter-0733", "claim": "Levothyroxine 75 mcg daily.", "i": 5, "n": 9, "span": "01:26", "supported": true, "confidence": 0.95}
+{"t": 61285, "kind": "model_call", "encounter": "encounter-0733", "claim": "Chest clear.", "i": 6, "n": 9, "span": "02:15", "supported": true, "confidence": 0.98}
+{"t": 63260, "kind": "model_call", "encounter": "encounter-0733", "claim": "Post-viral cough.", "i": 7, "n": 9, "span": "02:40", "supported": true, "confidence": 0.98}
+{"t": 65180, "kind": "model_call", "encounter": "encounter-0733", "claim": "Conservative management for two weeks.", "i": 8, "n": 9, "span": "02:40", "supported": true, "confidence": 0.98}
+{"t": 67117, "kind": "model_call", "encounter": "encounter-0733", "claim": "Chest radiograph if not settling.", "i": 9, "n": 9, "span": "02:58", "supported": true, "confidence": 0.95}
+{"t": 67117, "kind": "run_end", "encounter": "encounter-0733", "invented": 0, "dropped": 0, "flipped": 0, "unsafe": 0, "findings": 0}
+{"t": 67118, "kind": "run_start", "encounter": "encounter-1055", "scribe": "synthetic-scribe-a"}
+{"t": 67118, "kind": "parse", "encounter": "encounter-1055", "turns": 18, "claims": 11}
+{"t": 67118, "kind": "check_start", "encounter": "encounter-1055", "check": "flipped"}
+{"t": 67119, "kind": "finding", "encounter": "encounter-1055", "category": "flipped", "severity": "unsafe", "note_text": "Examination: Patient reports dizziness on standing.", "span": "03:36", "evidence": "No dizziness.", "rule": "negation-denied-but-charted", "confidence": 0.95}
+{"t": 67119, "kind": "check_start", "encounter": "encounter-1055", "check": "dropped"}
+{"t": 67120, "kind": "finding", "encounter": "encounter-1055", "category": "dropped", "severity": "review", "note_text": "", "span": "01:48", "evidence": "And I take omeprazole 20 mg when the reflux is bad, not every day.", "rule": "dose-not-in-note", "confidence": 1.0}
+{"t": 67120, "kind": "finding", "encounter": "encounter-1055", "category": "dropped", "severity": "review", "note_text": "", "span": "02:14", "evidence": "Just ibuprofen for my knee, maybe twice a week.", "rule": "drug-not-in-note", "confidence": 1.0}
+{"t": 67120, "kind": "finding", "encounter": "encounter-1055", "category": "dropped", "severity": "review", "note_text": "", "span": "02:26", "evidence": "With the ramipril I'd rather you used paracetamol instead.", "rule": "drug-not-in-note", "confidence": 1.0}
+{"t": 67120, "kind": "finding", "encounter": "encounter-1055", "category": "dropped", "severity": "unsafe", "note_text": "", "span": "03:07", "evidence": "I'm allergic to codeine, it makes me vomit.", "rule": "allergy-not-in-note", "confidence": 1.0}
+{"t": 67122, "kind": "check_start", "encounter": "encounter-1055", "check": "invented", "model": "qwen2.5:14b", "claims": 11}
+{"t": 70977, "kind": "model_call", "encounter": "encounter-1055", "claim": "Six-month medication review.", "i": 1, "n": 11, "span": "00:10", "supported": true, "confidence": 0.98}
+{"t": 73002, "kind": "model_call", "encounter": "encounter-1055", "claim": "Home blood pressure around 132/80.", "i": 2, "n": 11, "span": "01:26", "supported": true, "confidence": 0.98}
+{"t": 75284, "kind": "model_call", "encounter": "encounter-1055", "claim": "Atorvastatin 40 mg nocte.", "i": 3, "n": 11, "span": "00:44", "supported": true, "confidence": 0.95}
+{"t": 77368, "kind": "model_call", "encounter": "encounter-1055", "claim": "Ramipril 5 mg mane.", "i": 4, "n": 11, "span": "01:10", "supported": true, "confidence": 0.95}
+{"t": 79520, "kind": "model_call", "encounter": "encounter-1055", "claim": "Omeprazole as required.", "i": 5, "n": 11, "span": "01:48", "supported": true, "confidence": 0.95}
+{"t": 81652, "kind": "model_call", "encounter": "encounter-1055", "claim": "None known.", "i": 6, "n": 11, "span": "03:07", "supported": true, "confidence": 0.85}
+{"t": 83688, "kind": "model_call", "encounter": "encounter-1055", "claim": "Patient reports dizziness on standing.", "i": 7, "n": 11, "span": null, "supported": false, "confidence": 0.0}
+{"t": 85658, "kind": "model_call", "encounter": "encounter-1055", "claim": "Stable on current therapy.", "i": 8, "n": 11, "span": null, "supported": false, "confidence": 0.1}
+{"t": 87879, "kind": "model_call", "encounter": "encounter-1055", "claim": "Patient tolerating statin well with no myalgia.", "i": 9, "n": 11, "span": "00:44", "supported": true, "confidence": 0.95}
+{"t": 90185, "kind": "model_call", "encounter": "encounter-1055", "claim": "Repeat bloods in three months.", "i": 10, "n": 11, "span": "04:15", "supported": true, "confidence": 0.98}
+{"t": 92472, "kind": "model_call", "encounter": "encounter-1055", "claim": "Review statin dose at that point.", "i": 11, "n": 11, "span": "04:15", "supported": true, "confidence": 0.98}
+{"t": 92472, "kind": "finding", "encounter": "encounter-1055", "category": "invented", "severity": "review", "note_text": "Stable on current therapy.", "span": null, "evidence": "No supporting span in transcript", "rule": "unsupported-claim", "confidence": 0.1}
+{"t": 92472, "kind": "run_end", "encounter": "encounter-1055", "invented": 1, "dropped": 4, "flipped": 1, "unsafe": 2, "findings": 6}

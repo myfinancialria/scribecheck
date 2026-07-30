@@ -7,6 +7,7 @@ import json
 import sys
 from pathlib import Path
 
+from .events import EventLog, NullLog
 from .llm import ModelUnavailable
 from .run import run
 
@@ -31,6 +32,11 @@ def main(argv: list[str] | None = None) -> int:
         choices=["unsafe", "any", "never"],
         help="exit non-zero when findings of this class appear",
     )
+    ap.add_argument(
+        "--events",
+        default=None,
+        help="record run events (timestamped JSONL) here; the viewer's console replays it",
+    )
     a = ap.parse_args(argv)
 
     root = Path(a.path)
@@ -38,10 +44,11 @@ def main(argv: list[str] | None = None) -> int:
         print(f"no such path: {root}", file=sys.stderr)
         return 2
 
+    log = EventLog(a.events) if a.events else NullLog()
     reports = []
     for enc in _encounters(root):
         try:
-            r = run(enc, model=a.model, skip_model=a.skip_model)
+            r = run(enc, model=a.model, skip_model=a.skip_model, log=log)
         except ModelUnavailable as e:
             print(f"{C['unsafe']}{e}{C['off']}", file=sys.stderr)
             return 3

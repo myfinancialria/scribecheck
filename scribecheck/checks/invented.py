@@ -74,16 +74,33 @@ def _section_of(note: str, claim: Claim) -> str:
 
 
 def check(
-    turns: list[Turn], claims: list[Claim], model: str, transcript: str, note: str
+    turns: list[Turn],
+    claims: list[Claim],
+    model: str,
+    transcript: str,
+    note: str,
+    log=None,
+    encounter: str = "",
 ) -> list[Finding]:
     valid = {t.span_id for t in turns}
     by_span = {t.span_id: t.text for t in turns}
     findings: list[Finding] = []
 
-    for claim in claims:
+    for i, claim in enumerate(claims):
         section = _section_of(note, claim)
         prompt = PROMPT.format(transcript=transcript, claim=claim.text, section=section)
         span, conf = _parse(complete(prompt, model))
+        if log:
+            log.emit(
+                "model_call",
+                encounter=encounter,
+                claim=claim.text,
+                i=i + 1,
+                n=len(claims),
+                span=span if span in valid else None,
+                supported=bool(span and span in valid),
+                confidence=conf,
+            )
 
         if span and span in valid:
             continue  # located in the record — nothing to report
