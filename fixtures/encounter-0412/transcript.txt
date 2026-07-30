@@ -1,0 +1,21 @@
+# Synthetic encounter. No real patient data. Planted errors are documented in truth.md.
+00:12 clinician: Come in, take a seat. How have things been since March?
+00:21 patient: Mostly alright. The tiredness is still there in the afternoons.
+00:34 clinician: Any chest pain with that? Anything on exertion?
+00:41 patient: No, no chest pain. It's only when I bend forward, a sort of burning.
+00:58 clinician: Burning when you bend forward. Any shortness of breath climbing stairs?
+01:07 patient: A bit, yes. Two flights and I have to stop.
+01:22 clinician: Right. Let's go through your medicines.
+03:41 patient: I upped the metformin to 1000 mg twice a day last month like you said.
+03:55 clinician: Good, stay on that for now.
+04:10 patient: And I'm still on the amlodipine, the small one.
+04:19 clinician: Five milligrams, yes. Any swelling in the ankles from it?
+04:28 patient: No swelling.
+05:02 clinician: Any allergies I should have on file?
+05:08 patient: I'm allergic to penicillin. Came up in a rash when I was a kid.
+05:20 clinician: Noted. Nothing else?
+05:24 patient: No, nothing else.
+07:30 clinician: Your last HbA1c was 7.8, so we want that coming down.
+08:14 patient: My mother had heart trouble, but nobody's diabetic in the family that I know of.
+09:02 clinician: Understood. I'll book bloods for six weeks and we'll review then.
+09:15 patient: Six weeks, alright.

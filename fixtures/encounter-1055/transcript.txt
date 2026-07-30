@@ -1,0 +1,19 @@
+# Synthetic encounter. Medication-heavy review — tests dropped drugs and doses.
+00:10 clinician: This is your six-month medication review. Let's go through everything.
+00:22 patient: Alright. I've got the list here somewhere.
+00:35 patient: Atorvastatin, 40 mg at night.
+00:44 clinician: Still 40. Any muscle aches on it?
+00:51 patient: No aches, no.
+01:10 patient: Then the ramipril, 5 mg in the morning.
+01:19 clinician: And your blood pressure readings at home?
+01:26 patient: Around 132 over 80 most mornings.
+01:48 patient: And I take omeprazole 20 mg when the reflux is bad, not every day.
+02:05 clinician: That's fine as needed. Anything over the counter?
+02:14 patient: Just ibuprofen for my knee, maybe twice a week.
+02:26 clinician: With the ramipril I'd rather you used paracetamol instead.
+02:38 patient: Paracetamol, alright.
+03:02 clinician: Any allergies on record?
+03:07 patient: I'm allergic to codeine, it makes me vomit.
+03:30 clinician: Any dizziness standing up?
+03:36 patient: No dizziness.
+04:15 clinician: Bloods in three months and we'll review the statin dose then.

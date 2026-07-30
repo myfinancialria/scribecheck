@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.egg-info/
+
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+
+.DS_Store
+
+# findings.json IS committed on purpose — it is the real output of the bundled
+# fixtures, so `cd viewer && npm run dev` shows a populated report on a fresh clone.

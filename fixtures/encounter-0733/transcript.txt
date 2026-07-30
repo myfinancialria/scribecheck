@@ -1,0 +1,15 @@
+# Synthetic encounter. Clean note — the tool should stay quiet on the deterministic checks.
+00:08 clinician: What brings you in today?
+00:14 patient: I've had a cough for about ten days. Dry, mostly at night.
+00:29 clinician: Any fever with it?
+00:33 patient: No fever. I checked twice.
+00:47 clinician: Any shortness of breath?
+00:52 patient: No, breathing is fine.
+01:20 clinician: Are you on anything regular?
+01:26 patient: Just the levothyroxine, 75 mcg daily.
+01:38 clinician: And no allergies?
+01:42 patient: I'm allergic to codeine. It makes me sick.
+02:15 clinician: Then we'll avoid that. Chest sounds clear on examination.
+02:40 clinician: I think this is post-viral. Give it another two weeks.
+02:52 patient: And if it doesn't settle?
+02:58 clinician: Then come back and we'll get a chest film.

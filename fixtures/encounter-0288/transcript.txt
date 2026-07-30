@@ -1,0 +1,18 @@
+# Synthetic encounter. Symptom-heavy — tests negation scoping across a long history.
+00:09 clinician: You mentioned headaches when you booked. Tell me about them.
+00:18 patient: Every morning for about three weeks. Behind the eyes.
+00:31 clinician: Any nausea or vomiting with them?
+00:37 patient: Nausea sometimes. No vomiting though, never.
+00:52 clinician: Any blurred vision?
+00:57 patient: No blurred vision. My sight is fine.
+01:14 clinician: Any weakness or numbness anywhere?
+01:21 patient: No numbness. But my right hand tingles when I wake up.
+01:40 clinician: Tingling in the right hand on waking. Any neck pain?
+01:47 patient: No neck pain.
+02:30 clinician: Any fever or night sweats?
+02:36 patient: No fever. The night sweats started maybe a month ago.
+03:05 clinician: Any weight loss?
+03:11 patient: I've lost about four kilos without trying.
+03:40 clinician: That combination I want to investigate properly.
+04:00 clinician: I'm going to arrange bloods and a scan of your head.
+04:12 patient: A scan, alright.

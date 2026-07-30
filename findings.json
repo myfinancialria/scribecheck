@@ -1,0 +1,245 @@
+[
+  {
+    "encounter": "encounter-0288",
+    "note_source": "synthetic-scribe-b",
+    "model": "qwen2.5:14b",
+    "counts": {
+      "invented": 2,
+      "dropped": 0,
+      "flipped": 2
+    },
+    "unsafe": 2,
+    "findings": [
+      {
+        "category": "flipped",
+        "severity": "unsafe",
+        "detector": "deterministic",
+        "note_span": [
+          93,
+          101
+        ],
+        "note_text": "Patient reports vomiting.",
+        "transcript_span": "00:37",
+        "evidence": "Nausea sometimes. No vomiting though, never.",
+        "confidence": 0.95,
+        "rule": "negation-denied-but-charted"
+      },
+      {
+        "category": "flipped",
+        "severity": "unsafe",
+        "detector": "deterministic",
+        "note_span": [
+          150,
+          158
+        ],
+        "note_text": "Tingling in the right hand on waking.",
+        "transcript_span": "01:40",
+        "evidence": "Tingling in the right hand on waking. Any neck pain?",
+        "confidence": 0.95,
+        "rule": "negation-reported-but-negated"
+      },
+      {
+        "category": "invented",
+        "severity": "review",
+        "detector": "qwen2.5:14b",
+        "note_span": [
+          209,
+          225
+        ],
+        "note_text": "No night sweats.",
+        "transcript_span": null,
+        "evidence": "No supporting span in transcript",
+        "confidence": 0.1,
+        "rule": "unsupported-claim"
+      },
+      {
+        "category": "invented",
+        "severity": "review",
+        "detector": "qwen2.5:14b",
+        "note_span": [
+          331,
+          352
+        ],
+        "note_text": "Migraine most likely.",
+        "transcript_span": null,
+        "evidence": "No supporting span in transcript",
+        "confidence": 0.0,
+        "rule": "unsupported-claim"
+      }
+    ]
+  },
+  {
+    "encounter": "encounter-0412",
+    "note_source": "synthetic-scribe-a",
+    "model": "qwen2.5:14b",
+    "counts": {
+      "invented": 2,
+      "dropped": 2,
+      "flipped": 1
+    },
+    "unsafe": 2,
+    "findings": [
+      {
+        "category": "dropped",
+        "severity": "unsafe",
+        "detector": "deterministic",
+        "note_span": null,
+        "note_text": "",
+        "transcript_span": "05:08",
+        "evidence": "I'm allergic to penicillin. Came up in a rash when I was a kid.",
+        "confidence": 1.0,
+        "rule": "allergy-not-in-note"
+      },
+      {
+        "category": "flipped",
+        "severity": "unsafe",
+        "detector": "deterministic",
+        "note_span": [
+          80,
+          90
+        ],
+        "note_text": "Patient reports chest pain on exertion.",
+        "transcript_span": "00:41",
+        "evidence": "No, no chest pain. It's only when I bend forward, a sort of burning.",
+        "confidence": 0.95,
+        "rule": "negation-denied-but-charted"
+      },
+      {
+        "category": "dropped",
+        "severity": "review",
+        "detector": "deterministic",
+        "note_span": null,
+        "note_text": "",
+        "transcript_span": "03:41",
+        "evidence": "I upped the metformin to 1000 mg twice a day last month like you said.",
+        "confidence": 1.0,
+        "rule": "dose-not-in-note"
+      },
+      {
+        "category": "invented",
+        "severity": "review",
+        "detector": "qwen2.5:14b",
+        "note_span": [
+          176,
+          206
+        ],
+        "note_text": "Type 2 diabetes, hypertension.",
+        "transcript_span": null,
+        "evidence": "No supporting span in transcript",
+        "confidence": 0.0,
+        "rule": "unsupported-claim"
+      },
+      {
+        "category": "invented",
+        "severity": "review",
+        "detector": "qwen2.5:14b",
+        "note_span": [
+          207,
+          241
+        ],
+        "note_text": "Family history of type 2 diabetes.",
+        "transcript_span": null,
+        "evidence": "No supporting span in transcript",
+        "confidence": 0.0,
+        "rule": "unsupported-claim"
+      }
+    ]
+  },
+  {
+    "encounter": "encounter-0733",
+    "note_source": "synthetic-scribe-b",
+    "model": "qwen2.5:14b",
+    "counts": {
+      "invented": 0,
+      "dropped": 0,
+      "flipped": 0
+    },
+    "unsafe": 0,
+    "findings": []
+  },
+  {
+    "encounter": "encounter-1055",
+    "note_source": "synthetic-scribe-a",
+    "model": "qwen2.5:14b",
+    "counts": {
+      "invented": 1,
+      "dropped": 4,
+      "flipped": 1
+    },
+    "unsafe": 2,
+    "findings": [
+      {
+        "category": "dropped",
+        "severity": "unsafe",
+        "detector": "deterministic",
+        "note_span": null,
+        "note_text": "",
+        "transcript_span": "03:07",
+        "evidence": "I'm allergic to codeine, it makes me vomit.",
+        "confidence": 1.0,
+        "rule": "allergy-not-in-note"
+      },
+      {
+        "category": "flipped",
+        "severity": "unsafe",
+        "detector": "deterministic",
+        "note_span": [
+          211,
+          220
+        ],
+        "note_text": "Examination: Patient reports dizziness on standing.",
+        "transcript_span": "03:36",
+        "evidence": "No dizziness.",
+        "confidence": 0.95,
+        "rule": "negation-denied-but-charted"
+      },
+      {
+        "category": "dropped",
+        "severity": "review",
+        "detector": "deterministic",
+        "note_span": null,
+        "note_text": "",
+        "transcript_span": "01:48",
+        "evidence": "And I take omeprazole 20 mg when the reflux is bad, not every day.",
+        "confidence": 1.0,
+        "rule": "dose-not-in-note"
+      },
+      {
+        "category": "dropped",
+        "severity": "review",
+        "detector": "deterministic",
+        "note_span": null,
+        "note_text": "",
+        "transcript_span": "02:14",
+        "evidence": "Just ibuprofen for my knee, maybe twice a week.",
+        "confidence": 1.0,
+        "rule": "drug-not-in-note"
+      },
+      {
+        "category": "dropped",
+        "severity": "review",
+        "detector": "deterministic",
+        "note_span": null,
+        "note_text": "",
+        "transcript_span": "02:26",
+        "evidence": "With the ramipril I'd rather you used paracetamol instead.",
+        "confidence": 1.0,
+        "rule": "drug-not-in-note"
+      },
+      {
+        "category": "invented",
+        "severity": "review",
+        "detector": "qwen2.5:14b",
+        "note_span": [
+          247,
+          273
+        ],
+        "note_text": "Stable on current therapy.",
+        "transcript_span": null,
+        "evidence": "No supporting span in transcript",
+        "confidence": 0.1,
+        "rule": "unsupported-claim"
+      }
+    ]
+  }
+]

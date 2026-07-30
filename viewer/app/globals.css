@@ -1,0 +1,127 @@
+/* Tokens from the "Rohit Dev Tools UI" design system (DesignSync).
+   Do not hand-edit values here — change them in the design project and re-pull. */
+:root {
+  --bg-0: #06080c;
+  --bg-1: #0b0f16;
+  --panel: rgba(20, 26, 36, 0.66);
+  --panel-solid: #131923;
+  --line: rgba(226, 236, 255, 0.09);
+  --line-strong: rgba(226, 236, 255, 0.16);
+
+  --text: #e8eef7;
+  --dim: #8e99ab;
+  --faint: #5b6575;
+
+  --accent: #6ab0ff;
+  --accent-2: #c19bff;
+  --brand-grad: linear-gradient(92deg, var(--accent), var(--accent-2));
+
+  --call: #6ab0ff;
+  --unify: #c19bff;
+  --exit: #46d16a;
+  --fail: #ff6a5e;
+  --redo: #e8a33d;
+
+  --radius: 14px;
+  --radius-sm: 8px;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 40px rgba(0, 0, 0, 0.35);
+  --glow: 0 0 12px;
+
+  --fs-xs: 11px;
+  --fs-sm: 13px;
+  --fs-md: 14.5px;
+  --fs-lg: 19px;
+  --fs-xl: 26px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-0);
+  color: var(--text);
+  font-family: ui-sans-serif, -apple-system, "Segoe UI", Inter, system-ui, sans-serif;
+  font-size: var(--fs-md);
+  -webkit-font-smoothing: antialiased;
+}
+
+code, .mono { font-family: ui-monospace, "SF Mono", Menlo, monospace; }
+
+.wrap { max-width: 980px; margin: 0 auto; padding: 40px 28px 80px; }
+
+.brand {
+  font-size: var(--fs-xl);
+  font-weight: 600;
+  letter-spacing: -0.4px;
+  background: var(--brand-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin: 0;
+}
+
+.sub { color: var(--dim); font-size: var(--fs-sm); margin: 6px 0 0; }
+
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 26px 0 8px; }
+
+.stat {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+}
+.stat .k { color: var(--dim); font-size: var(--fs-xs); letter-spacing: 1.2px; text-transform: uppercase; }
+.stat .v { font-size: var(--fs-xl); font-weight: 600; margin-top: 6px; font-variant-numeric: tabular-nums; }
+.stat.bad .v { color: var(--fail); }
+.stat.warn .v { color: var(--redo); }
+.stat.ok .v { color: var(--exit); }
+
+.enc {
+  display: flex; align-items: baseline; justify-content: space-between;
+  gap: 12px; margin: 34px 0 14px; padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.enc h2 { font-size: var(--fs-lg); font-weight: 600; margin: 0; }
+.enc .meta { color: var(--faint); font-size: var(--fs-sm); }
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow);
+}
+/* Severity reads from the tag; the border only tints so the eye can group
+   cards while scrolling. */
+.card.unsafe { border-color: rgba(255, 106, 94, 0.28); }
+.card.review { border-color: rgba(232, 163, 61, 0.24); }
+
+.row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+
+.tag {
+  font-size: var(--fs-xs); letter-spacing: 0.8px; text-transform: uppercase;
+  padding: 4px 10px; border-radius: var(--radius-sm); border: 1px solid transparent;
+}
+.tag.unsafe { color: var(--fail); background: rgba(255, 106, 94, 0.12); border-color: rgba(255, 106, 94, 0.3); }
+.tag.review { color: var(--redo); background: rgba(232, 163, 61, 0.12); border-color: rgba(232, 163, 61, 0.3); }
+.tag.rule { color: var(--dim); background: rgba(226, 236, 255, 0.05); border-color: var(--line); letter-spacing: 0; text-transform: none; }
+.tag.det { color: var(--accent); background: rgba(106, 176, 255, 0.1); border-color: rgba(106, 176, 255, 0.25); letter-spacing: 0; text-transform: none; }
+
+.line { font-size: var(--fs-md); line-height: 1.6; margin: 0 0 8px; }
+.label { color: var(--faint); font-size: var(--fs-xs); text-transform: uppercase; letter-spacing: 1px; margin-right: 8px; }
+
+.hl { padding: 1px 5px; border-radius: 4px; }
+.hl.unsafe { background: rgba(255, 106, 94, 0.16); color: #ffb3ac; }
+.hl.review { background: rgba(232, 163, 61, 0.16); color: #f3ce93; }
+
+.ev { color: var(--dim); font-size: var(--fs-sm); line-height: 1.6; margin: 0; }
+.ts { color: var(--accent); }
+
+.clean {
+  border: 1px dashed var(--line-strong); border-radius: var(--radius);
+  padding: 22px; text-align: center; color: var(--exit); font-size: var(--fs-sm);
+}
+
+@media (max-width: 720px) { .grid { grid-template-columns: repeat(2, 1fr); } }
